@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dead Body Information Form - Full Version</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            margin: 0;
+        }
+
+        .form-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 6px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .main-title {
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            text-transform: uppercase;
+            border-bottom: 3px solid #333;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+            letter-spacing: 1px;
+        }
+
+        .section-header {
+            background-color: #333333;
+            color: #ffffff;
+            font-size: 18px;
+            font-weight: bold;
+            padding: 12px 15px;
+            margin-top: 35px;
+            margin-bottom: 20px;
+            border-radius: 3px;
+        }
+
+        .form-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .form-group.full-width {
+            flex: 100%;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 8px;
+            font-size: 14px;
+            color: #222;
+        }
+
+        .sub-label {
+            font-weight: normal;
+            font-size: 12px;
+            color: #666;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        input[type="text"], 
+        input[type="date"],
+        select, 
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+            font-size: 15px;
+            transition: border-color 0.3s;
+            background-color: #fafafa;
+        }
+
+        input[type="text"]:focus, 
+        select:focus, 
+        textarea:focus {
+            outline: none;
+            border-color: #3498db;
+            background-color: #fff;
+            box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+        }
+
+        .radio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 12px;
+            background: #f9f9f9;
+            padding: 15px;
+            border: 1px solid #eee;
+            border-radius: 4px;
+        }
+
+        .radio-item {
+            display: flex;
+            align-items: center;
+            font-size: 14px;
+        }
+
+        .radio-item input {
+            margin-right: 8px;
+            width: 18px;
+            height: 18px;
+            cursor: pointer;
+        }
+
+        .submit-btn {
+            background-color: #333;
+            color: #fff;
+            border: none;
+            padding: 15px 30px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 40px;
+            text-transform: uppercase;
+            transition: background-color 0.3s;
+        }
+
+        .submit-btn:hover {
+            background-color: #555;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <div class="main-title">Dead Body Information Form</div>
+
+    <div class="form-row">
+        <div class="form-group full-width">
+            <label>Unique Code:</label>
+            <span class="sub-label">(Use this same code on associated files, photographs or stored objects.)</span>
+            <input type="text" placeholder="e.g. 2023-ZA-0912">
+        </div>
+    </div>
+    <div class="form-row">
+        <div class="form-group full-width">
+            <label>Possible identity of body:</label>
+            <span class="sub-label">(Explain reasons for attributing a possible identity)</span>
+            <textarea rows="2" placeholder="Enter details..."></textarea>
+        </div>
+    </div>
+
+    <div class="section-header">Person Completing This Form</div>
+    <div class="form-row">
+        <div class="form-group">
+            <label>Name:</label>
+            <input type="text" placeholder="Full Name">
+        </div>
+        <div class="form-group">
+            <label>Official Status:</label>
+            <input type="text" placeholder="Title / Organization">
+        </div>
+    </div>
+    <div class="form-row">
+        <div class="form-group">
+            <label>Place & Date:</label>
+            <input type="text" placeholder="Location and Date">
+        </div>
+        <div class="form-group">
+            <label>Signature:</label>
+            <input type="text" placeholder="Type signature or initials">
+        </div>
+    </div>
+
+    <div class="section-header">Recovery Details</div>
+    <div class="form-row">
+        <div class="form-group full-width">
+            <label>Circumstances of finding:</label>
+            <span class="sub-label">(Include place, date, time, by whom found, and circumstances. Give GPS coordinates if available. Indicate if other bodies were recovered in the same area.)</span>
+            <textarea rows="4" placeholder="Enter recovery details..."></textarea>
+        </div>
+    </div>
+
+    <div class="section-header">A. Physical Description</div>
+    <div class="form-row">
+        <div class="form-group full-width">
+            <label>A.1 General condition (mark one):</label>
+            <div class="radio-grid">
+                <label class="radio-item"><input type="radio" name="condition" value="Complete body"> Complete body</label>
+                <label class="radio-item"><input type="radio" name="condition" value="Incomplete body"> Incomplete body</label>
+                <label class="radio-item"><input type="radio" name="condition" value="Partially skeletonized"> Partially skeletonized</label>
+                <label class="radio-item"><input type="radio" name="condition" value="Fully skeletonized"> Fully skeletonized</label>
+                <label class="radio-item"><input type="radio" name="condition" value="Well preserved"> Well preserved</label>
+                <label class="radio-item"><input type="radio" name="condition" value="Decomposed"> Decomposed</label>
+                <label class="radio-item"><input type="radio" name="condition" value="Burnt"> Burnt</label>
+                <label class="radio-item"><input type="radio" name="condition" value="Body part"> Body part</label>
+            </div>
+        </div>
+    </div>
+
+    <div class="form-row">
+        <div class="form-group">
+            <label>A.2 Apparent sex:</label>
+            <select>
+                <option value="">Select...</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Undetermined">Undetermined</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label>Evidence for sex:</label>
+            <input type="text" placeholder="(genitals, beard, etc.)">
+        </div>
+        <div class="form-group">
+            <label>A.3 Age group:</label>
+            <select>
+                <option value="">Select...</option>
+                <option value="Infant">Infant</option>
+                <option value="Child">Child</option>
+                <option value="Adolescent">Adolescent</option>
+                <option value="Adult">Adult</option>
+                <option value="Elderly">Elderly</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="form-row">
+        <div class="form-group">
+            <label>A.4 Physical description:</label>
+            <input type="text" placeholder="Height (crown to heel) & Weight">
+        </div>
+        <div class="form-group">
+            <label>A.5 Hair:</label>
+            <input type="text" placeholder="Head hair (color/length), Facial/Body hair">
+        </div>
+    </div>
+
+    <div class="form-row">
+        <div class="form-group full-width">
+            <label>A.6 Distinguishing features:</label>
+            <span class="sub-label">(Physical amputations, prosthesis, skin marks like scars/tattoos, apparent injuries, dental condition)</span>
+            <textarea rows="3" placeholder="Describe any obvious features..."></textarea>
+        </div>
+    </div>
+
+    <div class="section-header">B. Associated Evidence</div>
+    <div class="form-row">
+        <div class="form-group">
+            <label>B.1 Clothing:</label>
+            <input type="text" placeholder="Type, colours, fabrics, brand names...">
+        </div>
+        <div class="form-group">
+            <label>B.2 Footwear:</label>
+            <input type="text" placeholder="Type, colour, brand, size...">
+        </div>
+    </div>
+    <div class="form-row">
+        <div class="form-group">
+            <label>B.3 Eyewear:</label>
+            <input type="text" placeholder="Glasses, contact lenses...">
+        </div>
+        <div class="form-group">
+            <label>B.4 Personal items:</label>
+            <input type="text" placeholder="Watch, jewellery, wallet, keys, mobile...">
+        </div>
+    </div>
+    <div class="form-row">
+        <div class="form-group full-width">
+            <label>B.5 Identity Documents:</label>
+            <input type="text" placeholder="Identity card, passport, driving licence...">
+        </div>
+    </div>
+
+    <div class="section-header">C. Recorded Information</div>
+    <div class="form-row">
+        <div class="form-group">
+            <label>C.1 Photographs of body:</label>
+            <select>
+                <option value="No">No</option>
+                <option value="Yes">Yes</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label>Taken by whom? / Stored where?</label>
+            <input type="text" placeholder="Enter details...">
+        </div>
+    </div>
+    <div class="form-row">
+        <div class="form-group">
+            <label>C.2 Fingerprints Taken?</label>
+            <select>
+                <option value="No">No</option>
+                <option value="Yes">Yes</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label>Taken by whom? / Stored where?</label>
+            <input type="text" placeholder="Enter details...">
+        </div>
+    </div>
+
+    <div class="section-header">D. Status of Body</div>
+    <div class="form-row">
+        <div class="form-group">
+            <label>Storage Location:</label>
+            <span class="sub-label">(mortuary, refrigerated container, temporary burial)</span>
+            <input type="text" placeholder="Describe location...">
+        </div>
+        <div class="form-group">
+            <label>Under whose responsibility:</label>
+            <span class="sub-label">&nbsp;</span> <input type="text" placeholder="Name / Unit...">
+        </div>
+    </div>
+    <div class="form-row">
+        <div class="form-group">
+            <label>Released To whom and date:</label>
+            <input type="text" placeholder="Name / Date...">
+        </div>
+        <div class="form-group">
+            <label>Authorized by:</label>
+            <input type="text" placeholder="Authorizing person...">
+        </div>
+    </div>
+    <div class="form-row">
+        <div class="form-group full-width">
+            <label>Final destination:</label>
+            <input type="text" placeholder="Cemetery, cremation, repatriated...">
+        </div>
+    </div>
+
+    <button class="submit-btn" type="button" onclick="alert('Form ready! Data processing logic can be added here.')">Save Form Data</button>
+
+</div>
+
+</body>
+</html>
